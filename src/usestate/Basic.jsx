@@ -6,7 +6,7 @@ function Basic() {
 
   function tampilkanNama() {
     setNama(inputRef.current.value);
-  }
+  }``
 
   return (
     <div className="flex items-center justify-center min-h-screen bg-gray-100">
@@ -26,7 +26,7 @@ function Basic() {
           Submit
         </button>
         
-        <h2 className="text-xl font-semibold text-gray-800 mt-6">Name : {nama}</h2>
+        <h2 className="text-xl font-semibold text-gray-800 mt-6">Nama : {nama}</h2>
       </div>
     </div>
   )
