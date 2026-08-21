@@ -6,7 +6,7 @@ function Basic() {
 
   function tampilkanNama() {
     setNama(inputRef.current.value);
-  }``
+  }
 
   return (
     <div className="flex items-center justify-center min-h-screen bg-gray-100">
