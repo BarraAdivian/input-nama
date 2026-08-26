@@ -7,11 +7,12 @@ import Login from './formUncontrolledVsControlled/LoginForm.jsx';
 import LoginForm from './formUncontrolledVsControlled/LoginFormWithUseReff.jsx';
 import LoginFormControlled from './formUncontrolledVsControlled/LoginFormControlled.jsx';
 import SignUp from './formUncontrolledVsControlled/TugasFormSignUp.jsx';
+import Apps from './StyleComponents/dropDown.jsx';
 
 function AppUseState() {
     return (
         <div>
-            <SignUp />
+            <Praktik />
         </div>
     )
 }
